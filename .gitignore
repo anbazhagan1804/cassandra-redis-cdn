@@ -1,0 +1,18 @@
+﻿# Terraform local artifacts
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraformrc
+.tfsec/
+
+# Local caches and binaries
+infra/.tfbin/
+infra/.tfdata/
+infra/.terraformcache/
+.appdata/
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
